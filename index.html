@@ -505,6 +505,14 @@ h1 span{
 				<h5>Send a safeboda to pickup your package</h5>
         <img style="height: 150px; object-fit: contain;" src="CHUpills.png" alt="Weed Pills" />
 			</div>
+
+			<!-- Cannabis Pills  Product -->
+			<div class="card" role="button" tabindex="0" aria-label="View details for Cannabis Pills " onclick="openPopup('popup5')" onkeydown="if(event.key === 'Enter' || event.key === ' ') { event.preventDefault(); openPopup('popup5'); }">
+				<h3><span style="color: darkred;">Big Jar</span> Cannabis Pills </h3>
+				<h5>[ 1,000 Cannabis Pills  - UGX 700,000 ]</h5>
+				<h5>Send a safeboda to pickup your package</h5>
+				<img style="height: 150px; object-fit: contain;" src="CHUjar.png" alt="Cannabis Pills  product in a jar" />
+			</div>
 		</div>
 
 		<!-- Popup Overlay -->
@@ -555,6 +563,23 @@ h1 span{
         <p>Start with a small amount and wait several hours before taking more. Do not drive, mix with alcohol, or use if pregnant. Keep away from children.</p>
         <p>Send a SafeBoda to pick up your package. WhatsApp orders are open weekdays, 8:00AM - 5:00PM.</p>
             </div>
+
+			<div class="popup" id="popup5" style="display: none;">
+				<span class="close" onclick="closePopup()">&times;</span>
+				<h4>Big Jar - 1000 Cannabis Pills </h4>
+          <p>
+            💊 A discreet, smoke-free option for adults who prefer a measured edible experience. The compact pills are easy to carry and take without the smell of smoking.
+            </p>
+              <ul>
+                <li>✅ Available 1000 Pills in One Jar</li>
+                <li>✅ Gradual onset with long-lasting effects</li>
+                <li>✅ Store sealed in a cool, dry place</li>
+              </ul>
+          <p>1,000 Cannabis Pills  - UGX 700,000</p>
+          <p>Start with a small amount and wait several hours before taking more. Do not drive, mix with alcohol, or use if pregnant. Keep away from children.</p>
+          <p>Send a SafeBoda to pick up your package. WhatsApp orders are open weekdays, 8:00AM - 5:00PM.</p>
+				  
+			</div>
 
 			<div class="popup" id="popup4" style="display: none;">
 				<span class="close" onclick="closePopup()">&times;</span>
@@ -942,6 +967,7 @@ h1 span{
 			  document.getElementById('popup2').style.display = 'none';
 			  document.getElementById('popup3').style.display = 'none';
               document.getElementById('popup4').style.display = 'none';
+			  document.getElementById('popup5').style.display = 'none';
 			  document.getElementById(popupId).style.display = 'block';
 			}
 
