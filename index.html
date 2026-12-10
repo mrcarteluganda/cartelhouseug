@@ -513,6 +513,21 @@ h1 span{
 				<h5>Send a safeboda to pickup your package</h5>
 				<img style="height: 150px; object-fit: contain;" src="CHUjar.png" alt="Cannabis Pills  product in a jar" />
 			</div>
+
+			<!-- Bagofee Product -->
+			<div class="card" role="button" tabindex="0" aria-label="View details for Bagofee" onclick="openPopup('popup6')" onkeydown="if(event.key === 'Enter' || event.key === ' ') { event.preventDefault(); openPopup('popup6'); }">
+				<h3><span style="color: darkred;">Bag</span> of Weed [ INDICA 🍀 ]</h3>
+				<h5>
+					[ 1 KG - UGX 255,000 ]<br />
+					[ 2 KG - UGX 455,000 ]<br />
+					[ 3 KG - UGX 705,000 ]<br />
+					[ 4 KG - UGX 855,000 ]<br />
+					[ 5 KG - UGX 905,000 ]<br />
+					[ 6 KG - UGX 1,055,000 ]<br />
+				</h5>
+				<h5>Send a safeboda to pickup your package</h5>
+				<img style="height: 150px; object-fit: contain;" src="CHU_bags.png" alt="Bagofee cannabis bags" />
+			</div>
 		</div>
 
 		<!-- Popup Overlay -->
@@ -579,6 +594,25 @@ h1 span{
           <p>Start with a small amount and wait several hours before taking more. Do not drive, mix with alcohol, or use if pregnant. Keep away from children.</p>
           <p>Send a SafeBoda to pick up your package. WhatsApp orders are open weekdays, 8:00AM - 5:00PM.</p>
 				  
+			</div>
+
+			<div class="popup" id="popup6" style="display: none;">
+				<span class="close" onclick="closePopup()">&times;</span>
+				<h4>Bag of Weed [ INDICA 🍀 ]</h4>
+				<p>
+					1 KG - UGX 250,000<br />
+					2 KG - UGX 455,000<br />
+					3 KG - UGX 705,000<br />
+					4 KG - UGX 855,000<br />
+					5 KG - UGX 905,000<br />
+					6 KG - UGX 1,055,000
+				</p>
+        
+        <p>This is high-quality indica strain with a relaxing effect. Fresh from the farm.<br>The Extra UGX 5,000 involves TAX</p>
+         
+
+				<p>Send a SafeBoda to pick up your package.</p>
+				<p>WhatsApp orders are open weekdays, 8:00AM - 5:00PM.</p>
 			</div>
 
 			<div class="popup" id="popup4" style="display: none;">
@@ -968,6 +1002,7 @@ h1 span{
 			  document.getElementById('popup3').style.display = 'none';
               document.getElementById('popup4').style.display = 'none';
 			  document.getElementById('popup5').style.display = 'none';
+			  document.getElementById('popup6').style.display = 'none';
 			  document.getElementById(popupId).style.display = 'block';
 			}
 
